@@ -1,0 +1,39 @@
+name: Bug
+description: Report something that doesn't work
+labels: ["type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. **Don't paste personal data, CVs, or anything from someone else's account.** Security problems, privacy concerns and takedown requests go through [SECURITY.md](https://github.com/Turing-Council/careers/blob/main/SECURITY.md) instead.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - web
+        - worker
+        - core
+        - db
+        - mcp
+        - sources
+        - enrich
+        - auth
+        - privacy
+        - admin
+        - infra
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behaviour
+    validations:
+      required: true

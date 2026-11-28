@@ -1,5 +1,3 @@
-# Generic PR title check: any scope is allowed. Copy it into a repo (repo-template has it) and
-# scripts/apply-repo-settings.sh makes it a required check there.
 name: PR Title Check
 
 on:
@@ -29,3 +27,21 @@ jobs:
             ci
             chore
             revert
+          scopes: |
+            web
+            worker
+            core
+            db
+            mcp
+            sources
+            enrich
+            auth
+            privacy
+            tracker
+            alerts
+            admin
+            tokens
+            infra
+            ci
+            docs
+            deps

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Copyright / takedown request
+    url: https://github.com/Turing-Council/careers/security/advisories/new
+    about: A posting that shouldn't be listed, or a privacy concern? Report it privately (mark it "Takedown"). Don't open a public issue.
+  - name: Plan & decisions
+    url: https://github.com/Turing-Council/careers/tree/main/docs
+    about: Check the plan (docs/plan) and ADRs (docs/decisions) before opening an issue.

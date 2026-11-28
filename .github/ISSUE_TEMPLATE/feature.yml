@@ -1,0 +1,46 @@
+name: Feature / Task
+description: Implement a requirement or milestone task from docs/plan/
+labels: ["type:feature"]
+body:
+  - type: input
+    id: req_ids
+    attributes:
+      label: Requirement IDs
+      description: Comma-separated IDs from docs/plan/01-requirements.md (if applicable)
+      placeholder: "PUB-03, MCP-02"
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - web
+        - worker
+        - core
+        - db
+        - mcp
+        - sources
+        - enrich
+        - auth
+        - privacy
+        - admin
+        - infra
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What are we building and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Concrete exit conditions (tests, metrics, behaviours)
+      value: |
+        - [ ] Unit/integration tests added
+        - [ ] Docs or shared contracts updated if applicable
+    validations:
+      required: true
